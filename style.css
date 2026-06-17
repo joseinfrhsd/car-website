@@ -66,6 +66,15 @@ button:active {
   transform: translateY(1px);
 }
 
+.button-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
 /* Header */
 .main-header{
   text-align:center;
@@ -85,10 +94,11 @@ button:active {
 }
 
 /* Small utility classes for alternate button colors */
-.btn-primary1{ background:#f6c; }
-.btn-primary2{ background:#ffd54f; }
-.btn-primary3{ background:#9ad0ff; }
-.btn-primary4{ background:#b2f2bb; }
+.btn-primary1{ background: #df0a0a; }
+.btn-primary2{ background:rgb(240, 235, 62); }
+.btn-primary3{ background:#ecc816; }
+.btn-primary4{ background:#35e9c5; }
+.btn-primary5{ background:#dd64f3; }
 
 /* Keep buttons visually consistent (inherit base styles) */
 .car-names .btn-primary1,
@@ -98,4 +108,61 @@ button:active {
   color:#000;
   border-radius:12px;
   min-width:140px;
+}
+/* From Uiverse.io by SteveBloX */ 
+.card {
+  box-sizing: border-box;
+  width: 760px;
+  max-width: 95vw;
+  height: 560px;
+  background: rgba(217, 217, 217, 0.58);
+  border: 1px solid white;
+  box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(6px);
+  border-radius: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.5s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 22px;
+  user-select: none;
+  font-weight: bolder;
+  color: black;
+  font-size: 1.25rem;
+  margin: 60px auto;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.card-label {
+  font-size: 1.1rem;
+  color: #111;
+  padding: 0 8px;
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+  max-width: 90%;
+  padding: 0 8px;
+}
+
+.card:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+
+.card:active {
+  transform: scale(0.95) rotateZ(1.7deg);
 }
